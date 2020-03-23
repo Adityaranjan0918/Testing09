@@ -12,29 +12,29 @@
     border-top-right-radius: 6.25rem;
     border-top-left-radius: 0;
     border-bottom-left-radius: 0;
-    
+
     width: 1rem;
     height: 2rem;
   }
-  
+
   50% {
     border-radius: 6.25rem;
-    
+
     width: 2rem;
     height: 1rem;
-    
+
     margin-right: 0;
   }
-  
+
   100% {
     border-top-left-radius: 6.25rem;
     border-bottom-left-radius: 6.25rem;
     border-top-right-radius: 0;
     border-bottom-right-radius: 0;
-    
+
     width: 1rem;
     height: 2rem;
-    
+
     margin-right: 1rem;
   }
 }
@@ -45,29 +45,29 @@
     border-bottom-left-radius: 6.25rem;
     border-top-right-radius: 0;
     border-bottom-right-radius: 0;
-    
+
     width: 1rem;
     height: 2rem;
   }
-  
+
   50% {
     border-radius: 6.25rem;
-    
+
     width: 2rem;
     height: 1rem;
-    
+
     margin-right: 0;
   }
-  
+
   100% {
     border-radius: 6.25rem;
     border-top-right-radius: 6.25rem;
     border-top-left-radius: 0;
     border-bottom-left-radius: 0;
-    
+
     width: 1rem;
     height: 2rem;
-    
+
     margin-right: -1rem;
   }
 }*/
@@ -78,7 +78,7 @@
     transform: rotate(0deg);
     margin-right: 1rem;
   }
-  
+
   100% {
     transform: rotate(180deg);
     margin-right: -1rem;
@@ -90,13 +90,12 @@
     transform: rotate(180deg);
     margin-right: -1rem;
   }
-  
+
   100% {
     transform: rotate(0deg);
     margin-right: 1rem;
   }
 }
-
 
 
 * {
@@ -108,9 +107,9 @@
 .mainBody {
   height: 100vh;
   width: 100%;
-  
+
   transition: .4s;
-  
+
   display: flex;
   flex-direction: row;
   justify-content: center;
@@ -118,15 +117,14 @@
 }
 
 
-
 .toggleContainer {
   width: fit-content;
   height: fit-content;
   min-width: 6rem;
   min-height: 6rem;
-  
+
   transform: scale(2);
-  
+
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -137,18 +135,18 @@
   height: 3rem;
   width: 3rem;
   border-radius: 100px;
-  
+
   -webkit-appearance: none;
   appearance: none;
-  
+
   background: #000322;
   outline: none;
   border-radius: 30px;
-  
+
   cursor: pointer;
-  
+
   transition: .3s;
-  
+
   display: flex;
   flex-direction: row;
   justify-content: center;
@@ -164,10 +162,10 @@
 #checkbox::before {
   content: "";
   position: relative;
-  
+
   width: 2.5rem;
   height: 2.5rem;
-  
+
   background: #f6f6f6;
   border-radius: 100px;
   transition: .3s;
@@ -177,24 +175,22 @@
   content: "";
   position: absolute;
   background: #000322;
-  
+
   width: 1rem;
   height: 2rem;
-  
+
   margin-right: 1rem;
-  
+
   transform: rotate(0deg);
-  
-  
+
+
   border-top-left-radius: 6.25rem;
   border-bottom-left-radius: 6.25rem;
   border-right: 0;
-  
+
   transition: .4s border-radius;
   animation: checkboxAnimBack .4s;
 }
-
-
 
 
 #checkbox:checked::before {
@@ -203,15 +199,15 @@
 
 #checkbox:checked::after {
   animation: checkboxAnim .4s;
-  
+
   content: "";
   position: absolute;
-  
+
   transform: rotate(-180deg);
-  
+
   width: 1rem;
   height: 2rem;
-  
+
   margin-right: -1rem;
 }
 
@@ -220,10 +216,99 @@
 }
 
 
-
 .darkBg {
- background: #000322; 
+ background: #000322;
 }
 
 /* These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
 https://github.com/AshrafMorningstar */
+
+/* OVERRIDE WITH FUTURISTIC THEME */
+
+/* NEON-GLASS FUTURISTIC THEME INJECTED BY MASTER BOT */
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --neon-cyan: #00f3ff;
+    --neon-purple: #bc13fe;
+    --deep-space: #050510;
+    --text-glow: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+body {
+    background-color: var(--deep-space);
+    color: #e0e0ff;
+    font-family: 'Inter', 'Roboto', sans-serif;
+    background-image:
+        radial-gradient(circle at 15% 50%, rgba(188, 19, 254, 0.1), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(0, 243, 255, 0.1), transparent 25%);
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Glassmorphism Containers */
+.card, .container, section, header, footer, div[class*="box"], div[class*="wrapper"] {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border-radius: 16px;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Hover Effects */
+.card:hover, .container:hover, button:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 40px 0 rgba(0, 243, 255, 0.2);
+    border-color: var(--neon-cyan);
+}
+
+/* Futuristic Buttons */
+button, .btn, a.button {
+    background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0));
+    border: 1px solid var(--neon-cyan);
+    color: var(--neon-cyan);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px var(--neon-cyan);
+}
+
+button:hover, .btn:hover {
+    background: var(--neon-cyan);
+    color: var(--deep-space);
+    box-shadow: 0 0 20px var(--neon-cyan);
+}
+
+/* Text Glow */
+h1, h2, h3, h4, h5, h6 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #fff, #aaa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 15px rgba(255,255,255,0.3);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--deep-space);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--neon-purple);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--neon-cyan);
+}
