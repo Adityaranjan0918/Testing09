@@ -14,7 +14,6 @@ synonyms = wrapper.querySelector(".synonyms .list"),
 removeIcon = wrapper.querySelector(".search span");
 let audio;
 
- 
 
 function data(result, word){
     if(result.title){
@@ -29,7 +28,6 @@ function data(result, word){
         document.querySelector(".example span").innerText = definitions.example;
         audio = new Audio("https:" + result[0].phonetics[0].audio);
 
- 
 
         if(definitions.synonyms[0] == undefined){
             synonyms.parentElement.style.display = "none";
@@ -46,14 +44,12 @@ tag;
     }
 }
 
- 
 
 function search(word){
     fetchApi(word);
     searchInput.value = word;
 }
 
- 
 
 function fetchApi(word){
     wrapper.classList.remove("active");
@@ -65,7 +61,6 @@ function fetchApi(word){
     });
 }
 
- 
 
 searchInput.addEventListener("keyup", e =>{
     let word = e.target.value.replace(/s+/g, ' ');
@@ -74,7 +69,6 @@ searchInput.addEventListener("keyup", e =>{
     }
 });
 
- 
 
 volume.addEventListener("click", ()=>{
     volume.style.color = "#4D59FB";
@@ -84,7 +78,6 @@ volume.addEventListener("click", ()=>{
     }, 800);
 });
 
- 
 
 removeIcon.addEventListener("click", ()=>{
     searchInput.value = "";
