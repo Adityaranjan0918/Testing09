@@ -7,7 +7,6 @@
 */
 
 
-
 // ************************************************Numbers****************************************************************************
 
 // const score = 500
@@ -47,9 +46,6 @@
 // max = 30
 
 // console.log(Math.floor(Math.random() * (max - min +1) + min));
-
-
-
 
 
 // These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
