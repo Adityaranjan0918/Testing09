@@ -12,20 +12,19 @@ GitHub Profile: https://github.com/AshrafMorningstar
 */
 
 
-
 /* Please ❤ this if you like it! */
 
 
 (function($) { "use strict";
-		
+
 	//Page cursors
 
     document.getElementsByTagName("body")[0].addEventListener("mousemove", function(n) {
-        t.style.left = n.clientX + "px", 
-		t.style.top = n.clientY + "px", 
-		e.style.left = n.clientX + "px", 
-		e.style.top = n.clientY + "px", 
-		i.style.left = n.clientX + "px", 
+        t.style.left = n.clientX + "px",
+		t.style.top = n.clientY + "px",
+		e.style.left = n.clientX + "px",
+		e.style.top = n.clientY + "px",
+		i.style.left = n.clientX + "px",
 		i.style.top = n.clientY + "px"
     });
     var t = document.getElementById("cursor"),
@@ -45,9 +44,9 @@ GitHub Profile: https://github.com/AshrafMorningstar
         t.addEventListener("mouseover", n), t.addEventListener("mouseout", s)
     }
 
-	
+
 	//About page
-	
+
 	$(".about-text").on('click', function () {
 		$("body").addClass("about-on");
 	});
@@ -55,9 +54,9 @@ GitHub Profile: https://github.com/AshrafMorningstar
 		$("body").removeClass("about-on");
 	});
 
-	
+
 	//Contact page
-	
+
 	$(".contact-text").on('click', function () {
 		$("body").addClass("contact-on");
 	});
@@ -65,9 +64,9 @@ GitHub Profile: https://github.com/AshrafMorningstar
 		$("body").removeClass("contact-on");
 	});
 
-	
+
 	//Travel portfolio page
-	
+
 	$(".travel").on('click', function () {
 		$("body").addClass("travel-on");
 	});
@@ -75,9 +74,9 @@ GitHub Profile: https://github.com/AshrafMorningstar
 		$("body").removeClass("travel-on");
 	});
 
-	
+
 	//Wildlife portfolio page
-	
+
 	$(".wildlife").on('click', function () {
 		$("body").addClass("wildlife-on");
 	});
@@ -85,9 +84,9 @@ GitHub Profile: https://github.com/AshrafMorningstar
 		$("body").removeClass("wildlife-on");
 	});
 
-	
+
 	//Nature portfolio page
-	
+
 	$(".nature").on('click', function () {
 		$("body").addClass("nature-on");
 	});
@@ -95,5 +94,5 @@ GitHub Profile: https://github.com/AshrafMorningstar
 		$("body").removeClass("nature-on");
 	});
 
-	
-})(jQuery); 
+
+})(jQuery);
