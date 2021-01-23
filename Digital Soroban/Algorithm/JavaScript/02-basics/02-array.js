@@ -26,7 +26,6 @@ const myHeroes = [...Marval_Heroes, ...dc_Heroes];
 // console.log(myHeroes);
 
 
-
 //  Flatten Operators
 //to flatten the array its mean to remove the extra arrays in the array and all values add a one array.
 
@@ -36,8 +35,8 @@ const new_anotherArray = anotherArray.flat(Infinity);
 
 // console.log((Array.isArray("Vikram Pal")));  // output is because because this is not an array
 // console.log(Array.isArray([1,2,3,4,5]));   // output is True because this is an array
-// console.log((Array.from("Vikram Pal")));  
-// console.log((Array.from({name: "Aayush Pal"})));  // interesting Array 
+// console.log((Array.from("Vikram Pal")));
+// console.log((Array.from({name: "Aayush Pal"})));  // interesting Array
 
 
 let score1 = 100;
@@ -46,9 +45,6 @@ let score3 = 300;
 
 // console.log(Array.of(score1, score2, score3)); // output is [100, 200, 300] because this is an array
 // console.log(Array.of("Vikram Pal")); // output is ["Vikram Pal"] because this is an array
-
-
-
 
 
 // These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
