@@ -6,16 +6,16 @@
  Repository: https://github.com/AshrafMorningstar
 */
 
- 
+
  // 4 pillars of DOM
 
  // 1) Selecting of an Elements ...
  // 2) Changing HTML
  // 3) Changing CSS
- // 4) Event Listener 
- 
- 
-//   let A = document.querySelector("h1") // to select a elements 
+ // 4) Event Listener
+
+
+//   let A = document.querySelector("h1") // to select a elements
 //     console.log(A);
 
 
@@ -24,8 +24,7 @@
 
 // let C = document.querySelector("h1")   // change CSS
 // C.style.color = "red";
-// C.style.backgroundColor = "black"     // works only camelCase 
-
+// C.style.backgroundColor = "black"     // works only camelCase
 
 
 // let D = document.querySelector("h1")
@@ -63,16 +62,16 @@ btn.addEventListener("click", function(){
 let Name = document.querySelectorAll("h2")
 
 Name.forEach(function(e){
-    console.log(e); 
+    console.log(e);
 })
 
 
 let box =  document.getElementById("box")   // this method use  fro Id name element
- 
+
 // let box1 =  document.getElementsByClassName("box") // this method use for class name element
 
 box.textContent = "Vikram pal";   // this is use form change text in the element
-box.innerHTML = " <h1> Hello World</h1>"    //  this is use form change element 
+box.innerHTML = " <h1> Hello World</h1>"    //  this is use form change element
 
 // These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
 https://github.com/AshrafMorningstar
