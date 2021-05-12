@@ -13,14 +13,14 @@ $(document).ready(function() {
   var breakTime = parseInt($("#time5").html());
   var countdown = parseInt($("#countTime").html());
   var countdownBrake = parseInt($("#countTime").html());
-  
-    
+
+
   //click the START button to initiate the countdown with chosen values
   $("#startBtn").click(function() {
     $("#startBtn").hide();
     $("#resetBtn").html("Stop <i class='fas fa-stop'></i>");
-    
-        
+
+
     counter = setInterval(timer, 1000);
     countdown = workTime*= 60;
 
@@ -39,7 +39,7 @@ $(document).ready(function() {
       }
 
       function breakTimer() { //start the break time when session time is over
-        $("#sessionTime").html("Break Time:");        
+        $("#sessionTime").html("Break Time:");
         countdownBrake -= 1;
         if (countdownBrake === 0) { //if break time is over, show the end message
           clearInterval(startBreak);
@@ -52,10 +52,9 @@ $(document).ready(function() {
           $("#countTime").html(Math.floor(countdownBrake / 60) + ":0" + countdownBrake % 60);
         }
       } //end of break timer
-    } //end of timer 
+    } //end of timer
   }); //end of click START function
-  
-  
+
 
   $("#work25minus").click(function() {
     //click MINUS WORK clock - down to one minute
@@ -91,9 +90,9 @@ $(document).ready(function() {
     }
   });
 
-  
+
   //reset button works as STOP AND RESET for all timers
-  $("#resetBtn").click(function() {    
+  $("#resetBtn").click(function() {
     workTime = 25;
     breakTime = 5;
     clearInterval(counter);
@@ -103,10 +102,10 @@ $(document).ready(function() {
     $("#time25").html(workTime);
     $("#startBtn").show();
     $("#resetBtn").html("Reset <i class='fas fa-stopwatch'></i>");
-    $("#sessionTime").html("Session Time:");    
+    $("#sessionTime").html("Session Time:");
   });
-  
-  
+
+
 }); //end of document
 
 // These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
