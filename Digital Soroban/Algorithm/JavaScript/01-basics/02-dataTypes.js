@@ -12,27 +12,24 @@
 // Example of DataTypes : =>
 // let Name = "vikram" => string
 // let Age = 23 => number
-// let isLoggedIN = True/False => Boolean 
+// let isLoggedIN = True/False => Boolean
 //  let state; => undefine
-// let city = "Null" => null 
+// let city = "Null" => null
 
 
 // Primitive DataType : =>
 // Number  => 2 to  power 53
-// bigint => using for big numbers 
-// String => "" 
+// bigint => using for big numbers
+// String => ""
 // boolean => true/false
 // null => standalone Value
-// undefine =>  create a variable but not add a value 
+// undefine =>  create a variable but not add a value
 //symbol =>unique
 
 
 // Non-Primitive DataType : =>
 // Object => object always in square brackets []
 // Array => array always in querly bracket {}
-
-
-
 
 
 console.log(typeof undefined); // undefined because this is a type of dataType
