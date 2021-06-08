@@ -1,21 +1,30 @@
-name: CI Build
+
+name: CI/CD Pipeline
 
 on:
   push:
-    branches: [ "main", "master" ]
+    branches: [ main, master ]
   pull_request:
-    branches: [ "main", "master" ]
+    branches: [ main, master ]
 
 jobs:
-  build:
+  build_and_deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v3
       
-      - name: Run a one-line script
-        run: echo Hello, world!
-        
-      - name: Run a multi-line script
+      - name: Set up Environment
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+          
+      - name: Install & Test
         run: |
-          echo "This is a dummy build step to ensure the viral badge works."
-          echo "Add your real build commands here."
+          if [ -f package.json ]; then npm install && npm test || echo "No tests found"; fi
+          
+      - name: Deploy to GitHub Pages
+        if: github.ref == 'refs/heads/main'
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./
