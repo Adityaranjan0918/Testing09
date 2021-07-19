@@ -7,11 +7,10 @@
 */
 
 
-
 //  # Primitive DataType
 
 // There are 7 types of Primitive Type
- 
+
 // 1: String, 2: Number , 3: Boolean, 4: Null 5: Undefined, 6: Symbol, 7: BigInt
 
 
@@ -21,7 +20,7 @@ const scoreValue = 100.3    //*number datatype    # typeofval = number
 const isLoggedIN = false    //* boolean datatype    # typeofval = boolean
 const outSideTemp = null     //*null datatype  # typeofval = object
 let userEmail;     //*undefined datatype    # typeofval = undefined
- 
+
 const id = Symbol('123')      //* symbol datatype     # typeofval = symbol
 const anotherID = Symbol('123')
 // console.log(id === anotherID);
@@ -31,15 +30,13 @@ const bigNUmber = 1234567412332445n     //* BigInt datatype     # typeofval = bi
 // console.log(typeof bigNUmber);
 
 
-
-
 // # Reference (Non-Primitive DataType)
 
 // There are 3 main type of Reference DataType
 
 // 1: Array, 2: Object 3: Functions
 
-// 1: Array 
+// 1: Array
 const friends = ["Ankit", "Ashraf", "Damini"];
 
 // 2: Object
