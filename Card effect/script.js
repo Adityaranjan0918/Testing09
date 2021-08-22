@@ -15,24 +15,6 @@ GitHub Profile: https://github.com/AshrafMorningstar
 // -_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 var mouse = {
       X   : 0,
       Y   : 0,
@@ -75,30 +57,30 @@ setInterval(function(){
 }, 20);
 
 $('.slider .item').each(function(i){
-  
+
   if(i == 0){
-    
+
     $(this).addClass('active');
     $(this).next().addClass('next');
     $(this).prev().addClass('prev');
   }
-  
+
   $(this).attr('id', 'slide-'+i);
-  
+
   $(this).prepend(
     $('<div>', {class: 'blur', style: 'background-image: url(' + imags[i] + ');'}),
     $('<div>', {class: 'bg', style: 'background-image: url(' + imags[i] + ');'})
   )
-  
+
   $(this).find('.block').css('background-image', 'url(' + imags[i] + ')')
-  
+
   $('.navigations .dots').append(
     $('<li>', {class: i == 0 ? 'active' : '', id: i}).on('click', function(){
     var cSlide = $('.slider #slide-'+$(this).attr('id'));
-      
+
       $('.navigations .dots li').removeClass('active');
       $(this).addClass('active');
-      
+
       $('.slider .item').removeClass('active prev next');
       cSlide.addClass('active');
       cSlide.next().addClass('next');
