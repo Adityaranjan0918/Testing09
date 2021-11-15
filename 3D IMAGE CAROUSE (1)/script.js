@@ -18,7 +18,6 @@ var bgMusicURL = 'https://api.soundcloud.com/tracks/143041228/stream?client_id=5
 var bgMusicControls = true; // Show UI music control
 
 
-
 // ===================== start =======================
 // animation start after 1000 miliseconds
 setTimeout(init, 1000);
@@ -73,7 +72,7 @@ if (autoRotate) {
 // add background music
 if (bgMusicURL) {
   document.getElementById('music-container').innerHTML += `
-<audio src="${bgMusicURL}" ${bgMusicControls? 'controls': ''} autoplay loop>    
+<audio src="${bgMusicURL}" ${bgMusicControls? 'controls': ''} autoplay loop>
 <p>If you are reading this, it is because your browser does not support the audio element.</p>
 </audio>
 `;
