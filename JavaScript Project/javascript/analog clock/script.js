@@ -14,11 +14,10 @@ var seconds = document.getElementById("seconds");
 
 		var currentTime = new Date();
 
-		
+
 		var c_seconds = currentTime.getSeconds();
 		var c_minutes = currentTime.getMinutes();
 		var c_hours = currentTime.getHours();
-		
 
 
 		var s_deg = c_seconds * 6;
@@ -33,7 +32,6 @@ var seconds = document.getElementById("seconds");
 			seconds.style.transform = 'rotate('+s_deg+'deg)';
 			minutes.style.transform = 'rotate('+m_deg+'deg)';
 			hours.style.transform = 'rotate('+h_deg+'deg)';
-
 
 
 		}
