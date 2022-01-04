@@ -8,10 +8,9 @@
 
 import React, { useState, useEffect }   from 'react'
 import Gallery_Hero  from "../Components/Gallery/Gallery_Hero";
-import Gallery_Images from "../Components/Gallery/Gallery_Images"; 
+import Gallery_Images from "../Components/Gallery/Gallery_Images";
 import Join_Community from "../CommonField/Join_Community";
 import Loader from '../Components/Loader/Loader.jsx';
-
 
 
 const GalleryPage = () => {
