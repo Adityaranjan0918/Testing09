@@ -14,11 +14,11 @@ body {
     background-color: black;
     overflow: hidden;
   }
-  
+
   .merry-chritsmas {
     position: relative;
   }
-  
+
   .content-circle {
     position: relative;
     width: 450px;
@@ -31,7 +31,7 @@ body {
     -webkit-transform: translate3d(0, 0, 0);
     -moz-transform: translate3d(0, 0, 0);
   }
-  
+
   .content-circle:before {
     content:"";
     position: absolute;
@@ -52,7 +52,7 @@ body {
     top:40px;
     box-shadow:inset 7px -7px 0 rgba(0,0,0,0.09);
   }
-  
+
   .moon:before, .moon:after {
     content:"";
     position: absolute;
@@ -60,13 +60,13 @@ body {
     background-color:rgba(0,0,0,0.09);
     box-shadow:inset -5px 5px 0 rgba(0,0,0,0.09);
   }
-  .moon:before { 
+  .moon:before {
     width:30px;
     height:30px;
     top:50px;
     left:45px;
   }
-    
+
   .moon:after {
     width:40px;
     height:40px;
@@ -79,7 +79,7 @@ body {
     left:300px;
     cursor: pointer;
   }
-  
+
   .tree {
     position: absolute;
     width: 20px;
@@ -89,7 +89,7 @@ body {
     height:0;
     animation: drop 1s linear;
   }
-  
+
   .tree:before {
     content:"";
     position: absolute;
@@ -100,7 +100,7 @@ body {
     top:50px;
     left:-5px;
   }
-  
+
   .tree:after {
     content:"";
     position: absolute;
@@ -112,7 +112,7 @@ body {
     top:-180px;
     left:-65px;
   }
-  
+
   .tree-details {
     position: absolute;
     width: 150px;
@@ -123,7 +123,7 @@ body {
     left:-65px;
     z-index:1;
   }
-  
+
   .tree-details:before {
     content:"";
     position: absolute;
@@ -135,19 +135,19 @@ body {
     left:20px;
     box-shadow: 50px -50px #0a897c, 30px -70px #0a897c, 40px -130px #0a897c, 70px -5px #0a897c, 85px -75px #0a897c;
   }
-  
+
   .lights {
     position: absolute;
     opacity:0;
     animation: light 2s linear infinite, drop 1s linear .5s forwards;
   }
-  
+
   @keyframes light {
     0% {filter: drop-shadow(0 0 2px #fefae0) brightness(1);}
     50% {filter: drop-shadow(0 0 5px #fefae0) brightness(1.35);}
     100% {filter: drop-shadow(0 0 2px #fefae0) brightness(1);}
   }
-  
+
   .row-one {
     position: absolute;
     background-color: #e9d8a6;
@@ -158,7 +158,7 @@ body {
     left: -15px;
     box-shadow: 10px 10px #e9d8a6, 25px 15px #e9d8a6, 40px 18px #e9d8a6, 54px 15px #e9d8a6;
   }
-  
+
   .row-two {
     position: absolute;
     background-color: #e9d8a6;
@@ -169,7 +169,7 @@ body {
     top:-45px;
     box-shadow: 10px 10px #e9d8a6, 25px 17px #e9d8a6, 40px 24px #e9d8a6, 55px 28px #e9d8a6, 70px 30px #e9d8a6, 85px 29px #e9d8a6, 100px 25px #e9d8a6, 112px 20px #e9d8a6;
   }
-  
+
   .balls {
     position: absolute;
     background-color: #f34653;
@@ -181,7 +181,7 @@ body {
     box-shadow: -20px -55px #f34653, 25px -70px #f34653;
     animation: drop 1s linear 1s forwards;
   }
-  
+
   .balls:before {
     content:"";
     position: absolute;
@@ -193,7 +193,7 @@ body {
     top:-10px;
     box-shadow: 100px 10px #f34653, 25px -80px #f34653, 60px -120px #f34653;
   }
-  
+
   .balls:after {
     content:"";
     position: absolute;
@@ -205,7 +205,7 @@ body {
     left:40px;
     box-shadow: -35px -35px #94d2bd, -35px -105px #94d2bd, -60px 45px #94d2bd;
   }
-  
+
   .star {
     position: absolute;
     display: block;
@@ -220,7 +220,7 @@ body {
     opacity:0;
     animation: dropStar 1s linear 1.5s forwards;
       }
-  
+
   .star:before {
         border-bottom: 20px solid #f9c819;
         border-left: 7.5px solid transparent;
@@ -234,7 +234,7 @@ body {
         content: '';
         transform: rotate(-35deg);
       }
-  
+
   .star:after {
         position: absolute;
         display: block;
@@ -248,7 +248,7 @@ body {
         transform: rotate(-70deg);
         content: '';
       }
-     
+
       @keyframes drop {
     0% {transform: translateY(-470px) scaleY(0.9); opacity: 0;}
     5% {opacity: 1;}
@@ -257,7 +257,7 @@ body {
     75% {transform: translateY(-18px) scaleY(0.9); opacity: 1;}
     100% {transform: translateY(0px) scaleY(1); opacity: 1;}
   }
-  
+
      @keyframes dropStar {
     0% {transform: translateY(-470px) scaleY(0.9) rotate(-35deg); opacity: 0;}
     5% {opacity: 1;}
@@ -267,7 +267,7 @@ body {
     100% {transform: translateY(0px) scaleY(1) rotate(-35deg); opacity: 1;}
     100% {transform: translateY(0px) scaleY(1) rotate(-35deg); opacity: 1;}
   }
-  
+
   .shadow {
     position: absolute;
     border-radius: 50%;
@@ -279,15 +279,102 @@ body {
     left:-10px;
     animation: scale .5s linear forwards;
   }
-  
+
   @keyframes scale {
     0% {transform: scaleX(1);}
     100% {transform: scaleX(3);}
   }
-  
-  
-  
-  
+
 
 /* These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
 https://github.com/AshrafMorningstar */
+
+/* OVERRIDE WITH FUTURISTIC THEME */
+
+/* NEON-GLASS FUTURISTIC THEME INJECTED BY MASTER BOT */
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --neon-cyan: #00f3ff;
+    --neon-purple: #bc13fe;
+    --deep-space: #050510;
+    --text-glow: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+body {
+    background-color: var(--deep-space);
+    color: #e0e0ff;
+    font-family: 'Inter', 'Roboto', sans-serif;
+    background-image:
+        radial-gradient(circle at 15% 50%, rgba(188, 19, 254, 0.1), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(0, 243, 255, 0.1), transparent 25%);
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Glassmorphism Containers */
+.card, .container, section, header, footer, div[class*="box"], div[class*="wrapper"] {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border-radius: 16px;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Hover Effects */
+.card:hover, .container:hover, button:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 40px 0 rgba(0, 243, 255, 0.2);
+    border-color: var(--neon-cyan);
+}
+
+/* Futuristic Buttons */
+button, .btn, a.button {
+    background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0));
+    border: 1px solid var(--neon-cyan);
+    color: var(--neon-cyan);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px var(--neon-cyan);
+}
+
+button:hover, .btn:hover {
+    background: var(--neon-cyan);
+    color: var(--deep-space);
+    box-shadow: 0 0 20px var(--neon-cyan);
+}
+
+/* Text Glow */
+h1, h2, h3, h4, h5, h6 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #fff, #aaa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 15px rgba(255,255,255,0.3);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--deep-space);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--neon-purple);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--neon-cyan);
+}
