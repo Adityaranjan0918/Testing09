@@ -14,9 +14,9 @@ GitHub Profile: https://github.com/AshrafMorningstar
 *{
     padding: 0;
     margin: 0;
-   
+
       box-sizing: border-box;
- 
+
     font-family: 'Baloo Bhai 2', cursive;
 }
 nav{
@@ -33,7 +33,7 @@ nav{
     width: 100%;
     z-index: 9999;
     overflow: hidden;
-  
+
 }
 /* #navbar{
   position:fixed;
@@ -50,7 +50,7 @@ ul{
     position:fixed;
     right:0;
     padding-right: 15px;
-    
+
 }
 nav a{
     color: white;
@@ -67,23 +67,23 @@ nav a{
   align-items: flex-start;
     font-size: 2rem;
     color: #fff;
-    
+
     margin-right: 700px;
-   
+
 }
 .btn{
   margin-top: 30px;
-  
+
     color: white;
     cursor: pointer;
     border-radius: 25px;
     padding:1rem 2rem;
  }
- 
- 
+
+
 img{
     width: 100%;
-    
+
     object-fit: cover;
     object-position: center;
 }
@@ -91,19 +91,19 @@ header{
     background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.2)),url(https://images.unsplash.com/photo-1589302168068-964664d93dc0?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1887&q=80);
     background-position: center;
     background-size: cover;
-  
+
     height: 100vh;
 }
 #home{
     display: flex;
-  
+
     text-align: center;
     flex-direction: column;
     padding: 220px 200px;
     color: #fff;
     justify-content: center;
     align-items: center;
-    
+
     text-align: center;
 }
 .overlay{
@@ -122,7 +122,7 @@ header{
     width: 100%;
     z-index: 9999;
     overflow: hidden;
-  
+
 }
 
 #mobile ul li{
@@ -144,31 +144,31 @@ header{
   }
   #navbar{
     display: none;
-    
+
   }
   #home{
     display: flex;
-   
+
     margin-top: 20px;
-    
+
     text-align: center;
-   
+
     color: #fff;
     justify-content: center;
     align-items: center;
 
     text-align: center;
 }
-  
+
   .logo1{
-    
+
 
     justify-content: flex-start;
   align-items: flex-start;
     font-size: 1.8rem;
     color: #fff;
-    
-   
+
+
     margin-left: 20px;
     margin-right: 500px;
     margin-top: 15px;
@@ -180,11 +180,11 @@ header{
     margin: -7px;
   }
   header{
-    
+
     background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.2)),url(https://images.unsplash.com/photo-1589302168068-964664d93dc0?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1887&q=80);
     background-position: center;
     background-size: cover;
-  
+
     height: 180vh;
 }
 
@@ -193,7 +193,7 @@ header{
     text-align: center;
     width: 100%;
    color: yellow;
-  
+
 }
 
 
@@ -270,9 +270,6 @@ header{
 }
 
 
-
-
-
   #about{
 padding: 25px 0;
   }
@@ -332,7 +329,7 @@ padding: 25px 0;
     height: 37px;
     /* margin-top: 20px; */
     margin: 25px 45px 0 45px;
-   
+
     padding: 0 10px;
 border-radius: 14px;
     border:1px solid #777;
@@ -378,4 +375,94 @@ footer{
     width: 100%;
     background-color: #262626;
     color: white;
+}
+
+/* OVERRIDE WITH FUTURISTIC THEME */
+
+/* NEON-GLASS FUTURISTIC THEME INJECTED BY MASTER BOT */
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --neon-cyan: #00f3ff;
+    --neon-purple: #bc13fe;
+    --deep-space: #050510;
+    --text-glow: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+body {
+    background-color: var(--deep-space);
+    color: #e0e0ff;
+    font-family: 'Inter', 'Roboto', sans-serif;
+    background-image:
+        radial-gradient(circle at 15% 50%, rgba(188, 19, 254, 0.1), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(0, 243, 255, 0.1), transparent 25%);
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Glassmorphism Containers */
+.card, .container, section, header, footer, div[class*="box"], div[class*="wrapper"] {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border-radius: 16px;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Hover Effects */
+.card:hover, .container:hover, button:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 40px 0 rgba(0, 243, 255, 0.2);
+    border-color: var(--neon-cyan);
+}
+
+/* Futuristic Buttons */
+button, .btn, a.button {
+    background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0));
+    border: 1px solid var(--neon-cyan);
+    color: var(--neon-cyan);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px var(--neon-cyan);
+}
+
+button:hover, .btn:hover {
+    background: var(--neon-cyan);
+    color: var(--deep-space);
+    box-shadow: 0 0 20px var(--neon-cyan);
+}
+
+/* Text Glow */
+h1, h2, h3, h4, h5, h6 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #fff, #aaa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 15px rgba(255,255,255,0.3);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--deep-space);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--neon-purple);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--neon-cyan);
 }
