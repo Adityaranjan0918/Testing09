@@ -24,14 +24,9 @@ var ageSubmit = document.querySelector('.ageSubmit');
 //Traditionally, the full benefit age was 65, and early retirement benefits were first available at age 62, with a permanent reduction to 80 percent of the full benefit amount. Currently, the full benefit age is 66 for people born in 1943-1954, and it will gradually rise to 67 for those born in 1960 or later.
 
 
-
-
-
-
-	
 	function checkAge() {
 		var userAge = Number(ageField.value);
-		
+
 		if(userAge === 67) {
 			response.textContent = 'You can retire this year.';
 			response.style.backgroundColor = 'green';
@@ -44,9 +39,9 @@ var ageSubmit = document.querySelector('.ageSubmit');
 			retyear = year + remain;
 			response.textContent = 'You have ' + remain + ' years left before you are 67 and can collect social security. You will retire in ' + retyear +'.';
 			response.style.backgroundColor = '#ccc';
-			
+
 		}
-		
+
 
 	}
 
