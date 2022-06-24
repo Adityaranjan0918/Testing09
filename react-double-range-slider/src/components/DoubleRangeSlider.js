@@ -38,8 +38,6 @@ const DoubleRangeSlider = ({ min, max, onChange }) => {
         const maxPercent = getPercent(maxValRef.current);
 
 
-
-
         leftval.current.style.left = minPercent + "%"
         leftval.current.style.transform = `translate(-${minPercent + "%"}, -50%)`
 
@@ -68,9 +66,7 @@ const DoubleRangeSlider = ({ min, max, onChange }) => {
         }
 
 
-
     }, [maxVal, getPercent]);
-
 
 
     // Get min and max values when their state changes
@@ -81,8 +77,6 @@ const DoubleRangeSlider = ({ min, max, onChange }) => {
     //     // document.getElementById("inputone").style.
 
     // }, [minVal, maxVal, onChange]);
-
-
 
 
     return (
