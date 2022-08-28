@@ -62,9 +62,6 @@ function leadingZero(time){
 }
 
 
-
-
-
 // animate
 
 // play sound
