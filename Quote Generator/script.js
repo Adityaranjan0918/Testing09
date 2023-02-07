@@ -6,7 +6,6 @@
  Repository: https://github.com/AshrafMorningstar
 */
 
- 
 
  const quote = document.getElementById('quote');
  const author = document.getElementById('author')
@@ -19,7 +18,7 @@ const apiUrl = "http://api.quotable.io/random";
     quote.innerHTML= data.content;
     author.innerHTML = data.author;
 
-  
+
   }
 
   getQuote(apiUrl);
@@ -27,7 +26,6 @@ const apiUrl = "http://api.quotable.io/random";
   function tweet(){
     window.open("Ashraf Morningstar" + quote.innerHTML +"      ---- by " + author.innerHTML,"Tweet Window", "width=600, height=300");
   }
-
 
 
 // These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
