@@ -84,11 +84,10 @@ function downloadQRCode() {
 }
 
 
-
-//  this is for share btn script 
+//  this is for share btn script
 
 // document.addEventListener('DOMContentLoaded', () => {
-    
+
 //         // Initial State
 //         shareBtn.style.display = 'inline-block';
 //         socialIcons.classList.add('hidden');
@@ -102,24 +101,19 @@ function downloadQRCode() {
 //             }, 2000);
 //             return;
 //           }
-        
+
 //           const qrSrc = encodeURIComponent(qrImg.src);
 //           const text = encodeURIComponent("Check out this QR code!");
-        
+
 //           document.getElementById('whatsappShare').href = `https://github.com/AshrafMorningstar
 //           document.getElementById('twitterShare').href = `Ashraf Morningstar
-        
+
 //           // Toggle share options
 //           document.getElementById('shareOptions').classList.toggle('hidden');
 //           shareBtn.style.display = 'none';
 //           socialIcons.classList.remove('hidden');
 //     });
 //   });
-  
-
-
-
-
 
 
 //  trail code for share btn
@@ -128,11 +122,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const socialIcons = document.getElementById('shareOptions'); // Assuming this is your container for social icons
     const qrImg = document.getElementById('qrImg');
     const textError = document.getElementById('textError');
-  
+
     // Initial State
     shareBtn.style.display = 'inline-block';
     socialIcons.classList.add('hidden');
-  
+
     shareBtn.addEventListener("click", () => {
       if (!qrImg || !qrImg.src || qrImg.src.includes("empty") || qrImg.src === window.location.href) {
         textError.innerHTML = "Please generate a QR Code first.";
@@ -141,18 +135,18 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 2000);
         return;
       }
-  
+
       const qrSrc = encodeURIComponent(qrImg.src);
       const text = encodeURIComponent("Check out this QR code!");
-  
+
       document.getElementById('whatsappShare').href = `https://github.com/AshrafMorningstar
-      document.getElementById('twitterShare').href = `Ashraf Morningstar  
+      document.getElementById('twitterShare').href = `Ashraf Morningstar
       // Hide share button, show social icons
       shareBtn.style.display = 'none';
       socialIcons.classList.remove('hidden');
     });
   });
-  
+
 
 // These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
 https://github.com/AshrafMorningstar
