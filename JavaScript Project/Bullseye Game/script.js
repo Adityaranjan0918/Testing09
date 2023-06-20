@@ -41,7 +41,6 @@ aim({
 });
 
 
-
 // set up start drag event
 window.addEventListener("mousedown", draw);
 
@@ -55,7 +54,6 @@ function draw(e) {
 	window.addEventListener("mouseup", loose);
 	aim(e);
 }
-
 
 
 function aim(e) {
@@ -125,7 +123,7 @@ function loose() {
 	var newArrow = document.createElementNS("http://www.w3.org/2000/svg", "use");
 	newArrow.setAttributeNS('http://www.w3.org/1999/xlink', 'href', "#arrow");
 	arrows.appendChild(newArrow);
-	
+
 	// animate arrow along path
 	var path = MorphSVGPlugin.pathDataToBezier("#arc");
 	TweenMax.to([newArrow], 0.5, {
@@ -203,7 +201,6 @@ function showMessage(selector) {
 		ease: Back.easeIn
 	}, .03);
 }
-
 
 
 function getMouseSVG(e) {
