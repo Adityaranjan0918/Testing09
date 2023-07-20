@@ -9,11 +9,10 @@
 @import url("https://fonts.googleapis.com/css?family=Exo:700");
 
 
-
 /*CLEARFIX*/
-.clearfix:after {content: ".";	display: block;	clear: both; visibility: hidden; line-height: 0; height: 0;} 
-.clearfix {	display: inline-block;} 
-html[xmlns] .clearfix {display: block;} 
+.clearfix:after {content: ".";	display: block;	clear: both; visibility: hidden; line-height: 0; height: 0;}
+.clearfix {	display: inline-block;}
+html[xmlns] .clearfix {display: block;}
 * html .clearfix {height: 1%;}
 
 /*CSS RESET*/
@@ -71,8 +70,8 @@ body, hmtl{background: #444; font-family: 'Exo', sans-serif;}
 	top:55px;
 	left:0;
 	height:5px;
-	background:#f36666;	
-	
+	background:#f36666;
+
 	-webkit-transition: all 0.2s ease;
 	-moz-transition:    all 0.2s ease;
 	-o-transition:      all 0.2s ease;
@@ -91,10 +90,10 @@ body, hmtl{background: #444; font-family: 'Exo', sans-serif;}
 	text-transform:uppercase;
 	font-size:12px;
 	color:#ccc;
-	
+
 	border-left:1px solid rgba(255,255,255,0.2);
 	box-shadow: inset 1px 1px 0 rgba(0,0,0,0.5) ;
-	
+
 	text-shadow:rgba(0,0,0,0.8) 1px 1px 0px;
 }
 
@@ -111,8 +110,6 @@ body, hmtl{background: #444; font-family: 'Exo', sans-serif;}
 }
 
 
-
-
 /*CONTENT*/
 #content-wrap{
 	width:600px;
@@ -121,18 +118,17 @@ body, hmtl{background: #444; font-family: 'Exo', sans-serif;}
 h1, h2{
 	color:#ccc;
 	text-shadow:rgba(0,0,0,0.8) 1px 1px 1px;
-	text-align:center;	
-	
+	text-align:center;
+
 	-webkit-transition: all 0.5s ease;
 	-moz-transition:    all 0.5s ease;
 	-o-transition:      all 0.5s ease;
 	-ms-transition:     all 0.5s ease;
-	transition:         all 0.5s ease;	
+	transition:         all 0.5s ease;
 }
 
 h1{	font-size:36px;}
 h2{font-size:16px;	margin:15px 0 40px;	}
-
 
 
 .row{
@@ -170,8 +166,8 @@ h2{font-size:16px;	margin:15px 0 40px;	}
 	box-shadow: 0 1px 0 rgba(0,0,0,0.5) ;
 	width:20px;
 	height:20px;
-	
-	
+
+
 }
 
 .row.active .row-btn{	background:#f36666;}
@@ -185,7 +181,7 @@ h2{font-size:16px;	margin:15px 0 40px;	}
 	border-top:1px solid rgba(255,255,255,0.2);
 	box-shadow: 0 1px 0 rgba(0,0,0,0.5) ;
 	margin:30px auto;
-	cursor:pointer;	
+	cursor:pointer;
 	color:#ccc;
 	text-shadow:rgba(0,0,0,0.8) 1px 1px 1px;
 	text-align:center;
@@ -195,12 +191,9 @@ h2{font-size:16px;	margin:15px 0 40px;	}
 #top:active{
 	background:#333;
 	border-bottom:1px solid rgba(255,255,255,0.2);
-	box-shadow: inset 0 1px 0 rgba(0,0,0,0.5) ;	
+	box-shadow: inset 0 1px 0 rgba(0,0,0,0.5) ;
 	border-top:none;
 }
-
-
-
 
 
 /*ANIMATION*/
@@ -209,7 +202,7 @@ h2{font-size:16px;	margin:15px 0 40px;	}
 	-moz-transition:    all 0.1s ease;
 	-o-transition:      all 0.1s ease;
 	-ms-transition:     all 0.1s ease;
-	transition:         all 0.1s ease;	
+	transition:         all 0.1s ease;
 }
 
 /*hide left*/
@@ -228,7 +221,7 @@ h2{
 	-webkit-transform: translateX(200px);
 	-o-transform: translateX(200px);
 	-ms-transform: translateX(200px);
-	transform: translateX(200px);	
+	transform: translateX(200px);
 	opacity:0;
 }
 
@@ -238,9 +231,99 @@ h1.animationActive, h2.animationActive {
 	-webkit-transform: translateX(0px);
 	-o-transform: translateX(0px);
 	-ms-transform: translateX(0px);
-	transform: translateX(0px);	
+	transform: translateX(0px);
 	opacity:1;
 }
 
 /* These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
 https://github.com/AshrafMorningstar */
+
+/* OVERRIDE WITH FUTURISTIC THEME */
+
+/* NEON-GLASS FUTURISTIC THEME INJECTED BY MASTER BOT */
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --neon-cyan: #00f3ff;
+    --neon-purple: #bc13fe;
+    --deep-space: #050510;
+    --text-glow: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+body {
+    background-color: var(--deep-space);
+    color: #e0e0ff;
+    font-family: 'Inter', 'Roboto', sans-serif;
+    background-image:
+        radial-gradient(circle at 15% 50%, rgba(188, 19, 254, 0.1), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(0, 243, 255, 0.1), transparent 25%);
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Glassmorphism Containers */
+.card, .container, section, header, footer, div[class*="box"], div[class*="wrapper"] {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border-radius: 16px;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Hover Effects */
+.card:hover, .container:hover, button:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 40px 0 rgba(0, 243, 255, 0.2);
+    border-color: var(--neon-cyan);
+}
+
+/* Futuristic Buttons */
+button, .btn, a.button {
+    background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0));
+    border: 1px solid var(--neon-cyan);
+    color: var(--neon-cyan);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px var(--neon-cyan);
+}
+
+button:hover, .btn:hover {
+    background: var(--neon-cyan);
+    color: var(--deep-space);
+    box-shadow: 0 0 20px var(--neon-cyan);
+}
+
+/* Text Glow */
+h1, h2, h3, h4, h5, h6 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #fff, #aaa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 15px rgba(255,255,255,0.3);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--deep-space);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--neon-purple);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--neon-cyan);
+}
