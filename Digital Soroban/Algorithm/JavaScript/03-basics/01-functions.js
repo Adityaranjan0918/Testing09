@@ -6,7 +6,7 @@
  Repository: https://github.com/AshrafMorningstar
 */
 
-// Example of Functions 
+// Example of Functions
 
 function sayName (){
     console.log("V");
@@ -14,7 +14,7 @@ function sayName (){
     console.log("k");
     console.log("r");
     console.log("m");
-    console.log("V"); 
+    console.log("V");
 }
 
 // sayName();
@@ -23,7 +23,7 @@ function sayName (){
 //     console.log(num1 + num2);
 // }
 
-// addTwoNumbers(154, 675);   // Normal way  
+// addTwoNumbers(154, 675);   // Normal way
 // addTwoNumbers(154, "675");    // string type
 // addTwoNumbers(154, null);    // null type
 
@@ -46,7 +46,7 @@ function loginUserMessage (username = "kishan") {
         console.log("Please enter the user name");
         return
     }
-    
+
         return` ${username} just logged In`
 }
 // console.log(loginUserMessage("Vikram"));       // output:  Vikram just logged In
@@ -60,7 +60,6 @@ function calculateCartPrice(val1, val2, ...num1){
 // console.log(calculateCartPrice(200, 500, 900,2000));
 
 
-
 // object function example
 const user ={
     username: "vikram Pal",
@@ -68,11 +67,11 @@ const user ={
 }
 
 function handleObject(anyObject){
-    console.log(`The Username is ${anyObject.username} and Price is ${anyObject.Price}`);   
+    console.log(`The Username is ${anyObject.username} and Price is ${anyObject.Price}`);
 }
 
 // handleObject(user);
-// handleObject({                        // You Can pass the value directly like this 
+// handleObject({                        // You Can pass the value directly like this
 //     username: "Aayush Pal",
 //     Price: 3500
 // })
@@ -86,7 +85,7 @@ function returnMyArray (getArray){
 }
 
 // console.log(returnMyArray(myArray));
-// console.log(returnMyArray([500,300, 1000, 600, 400]));    // direct print the value 
+// console.log(returnMyArray([500,300, 1000, 600, 400]));    // direct print the value
 
 // These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
 https://github.com/AshrafMorningstar
