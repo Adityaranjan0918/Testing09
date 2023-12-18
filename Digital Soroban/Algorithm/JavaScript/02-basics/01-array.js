@@ -37,21 +37,12 @@ console.log("C", myArr);
 console.log(myn2);
 
 
-
-
-
-
-
-
-
-
 // console.log(myArr.includes(11));         // to check the value is present in the array or not
 // console.log(myArr.indexOf(5));         // to check  the index value of the value
 
 // const newArr = myArr.join()       // to join the array values
 console.log(myArr);
 // console.log( typeof newArr);
-
 
 
 // These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
