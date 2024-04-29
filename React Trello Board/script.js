@@ -19,8 +19,6 @@ function _defineProperty(obj, key, value) {if (key in obj) {Object.definePropert
         category: "todo" }] });_defineProperty(this, "onDragOver",
 
 
-
-
     ev => {
       ev.preventDefault();
     });_defineProperty(this, "onDragStart",
@@ -78,7 +76,6 @@ function _defineProperty(obj, key, value) {if (key in obj) {Object.definePropert
     });
 
 
-
     return /*#__PURE__*/(
       React.createElement("div", null, /*#__PURE__*/
       React.createElement("div", { id: "background-image" }), /*#__PURE__*/
@@ -120,10 +117,6 @@ function _defineProperty(obj, key, value) {if (key in obj) {Object.definePropert
         class: "trash-drop",
         onDrop: e => this.onDrop(e, "trash"),
         onDragOver: e => this.onDragOver(e) }, "Drop here to remove"))));
-
-
-
-
 
 
   }}
