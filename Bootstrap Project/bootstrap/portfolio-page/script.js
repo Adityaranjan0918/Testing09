@@ -28,25 +28,19 @@ const Menu = props => {
     React.createElement("a", { href: "#welcome-section", onClick: props.toggleMenu }, "HOME")), /*#__PURE__*/
 
 
-
     React.createElement("li", null, /*#__PURE__*/
     React.createElement("a", { href: "#about", onClick: props.toggleMenu }, "ABOUT")), /*#__PURE__*/
-
 
 
     React.createElement("li", null, /*#__PURE__*/
     React.createElement("a", { href: "#projects", onClick: props.toggleMenu }, "PORTFOLIO")), /*#__PURE__*/
 
 
-
     React.createElement("li", null, /*#__PURE__*/
     React.createElement("a", { href: "#contact", onClick: props.toggleMenu }, "CONTACT"))), /*#__PURE__*/
 
 
-
-
     React.createElement(SocialLinks, null))));
-
 
 
 };
@@ -72,11 +66,7 @@ const Nav = props => {
     React.createElement("span", null))))));
 
 
-
-
-
 };
-
 
 
 /***********************
@@ -102,10 +92,6 @@ const Header = props => {
     React.createElement("a", { href: "#contact", className: "cta" }, "get in touch")))));
 
 
-
-
-
-
 };
 
 
@@ -127,12 +113,7 @@ const About = props => {
     React.createElement("p", null, "I am a web developer and UX designer based in the beautiful west coast of Spain, Galicia."), /*#__PURE__*/
 
 
-
     React.createElement("p", null, "I really enjoy solving problems as well as making things pretty and easy to use. I can't stop learning new things; the more, the better. I also love photography, a hobby I'm taking along since the good old film cameras. Oh, and rice with milk; I have a passion for rice with milk!")), /*#__PURE__*/
-
-
-
-
 
 
     React.createElement("div", { className: "title" }, /*#__PURE__*/
@@ -144,11 +125,7 @@ const About = props => {
     React.createElement("p", null, "For the front-end I usually work with Javascript, either standalone or including popular frameworks like ReactJS and VueJS. I also make the web pretty by using Sass, CSS and, whenever needed, any of their friends: Bootstrap, Bulma, etc."), /*#__PURE__*/
 
 
-
-
     React.createElement("p", null, "For the back-end I also work with Javascript (NodeJS, Express, MongoDB, etc). But, of course, whenever the project requires PHP, I do PHP as well (Wordpress, Laravel, etc).")), /*#__PURE__*/
-
-
 
 
     React.createElement("div", { className: "desc" }, /*#__PURE__*/
@@ -156,16 +133,7 @@ const About = props => {
     React.createElement("p", null, "I feel comfortable working with many Adobe products. Photoshop, Illustrator, InDesign, Lightroom or Xd are some kind of industry standards and I love working with them. I'm not limited to them, though: Gimp, Inkscape or Figma are also very valid applications that I've been working with."), /*#__PURE__*/
 
 
-
-
-
     React.createElement("p", null, "User interfaces, brochures, books, branding... You name it! As I mentioned, creating pretty things is particularly important for me."))))));
-
-
-
-
-
-
 
 
 };
@@ -212,11 +180,7 @@ const Project = props => {
     React.createElement("i", { className: "fas fa-external-link-alt" }))))));
 
 
-
-
-
 };
-
 
 
 /***********************
@@ -236,10 +200,6 @@ const Projects = props => {
     React.createElement("a", { href: "https://www.freecodecamp.org/", target: "_blank", rel: "noopener noreferrer" }, "freeCodeCamp"), ", where I've been coding for almost 7 months non-stop until I completed all the projects required to get my Full-Stack Developer certification.")), /*#__PURE__*/
 
 
-
-
-
-
     React.createElement("div", { className: "projects-wrapper" }, /*#__PURE__*/
     React.createElement(Project, {
       title: "Anonymous Message Board.",
@@ -252,8 +212,6 @@ const Projects = props => {
 
 
     React.createElement("p", null, "This is a full-stack website that I made which lets the users read and post anonymous messages and replies.")), /*#__PURE__*/
-
-
 
 
     React.createElement(Project, {
@@ -269,8 +227,6 @@ const Projects = props => {
     React.createElement("p", null, "Another full-stack website to check the current value of any requested stock in the market.")), /*#__PURE__*/
 
 
-
-
     React.createElement(Project, {
       title: "Personal Library.",
       img: 'https://raw.githubusercontent.com/yagoestevez/fcc-portfolio/master/src/Components/Projects/Images/PersonalLibrary.jpg',
@@ -280,8 +236,6 @@ const Projects = props => {
 
     React.createElement("small", null, "Built using Node, Express, MongoDB, JS + jQuery, CSS + Bootstrap and Pug."), /*#__PURE__*/
     React.createElement("p", null, "A full-stack website to store book titles and comments to each book into a remote database.")), /*#__PURE__*/
-
-
 
 
     React.createElement(Project, {
@@ -305,8 +259,6 @@ const Projects = props => {
     React.createElement("p", null, "Another full-stack for converting values from the Internation System of Units (Metric) into the imperial units.")), /*#__PURE__*/
 
 
-
-
     React.createElement(Project, {
       title: "URL Shortener Microservice.",
       img: 'https://raw.githubusercontent.com/yagoestevez/fcc-portfolio/master/src/Components/Projects/Images/Cortala.jpg',
@@ -318,8 +270,6 @@ const Projects = props => {
     React.createElement("p", null, "A microservice which takes a raw URL and makes it a short link to make it easy to sent it through the Internet.")), /*#__PURE__*/
 
 
-
-
     React.createElement(Project, {
       title: "Exercise Tracker.",
       img: 'https://raw.githubusercontent.com/yagoestevez/fcc-portfolio/master/src/Components/Projects/Images/ExerciseTracker.jpg',
@@ -329,8 +279,6 @@ const Projects = props => {
 
     React.createElement("small", null, "Built using Node, Express, VueJS + Vue Router and CSS + Bootstrap."), /*#__PURE__*/
     React.createElement("p", null, "A service which lets the users save their daily exercise (or anything) into a log for them to check it later.")), /*#__PURE__*/
-
-
 
 
     React.createElement(Project, {
@@ -352,7 +300,6 @@ const Projects = props => {
 
     React.createElement("small", null, "Built using CSS, JS and D3.js."), /*#__PURE__*/
     React.createElement("p", null, "A treemap diagram representing groups of pledges and sales from a particular category.")), /*#__PURE__*/
-
 
 
     React.createElement(Project, {
@@ -406,8 +353,6 @@ const Projects = props => {
     React.createElement("p", null, "A TicTacToe game with a basic AI algorithm made for the legacy front-end projects on FreeCodeCamp.")), /*#__PURE__*/
 
 
-
-
     React.createElement(Project, {
       title: "Twitch Clone.",
       img: 'https://raw.githubusercontent.com/yagoestevez/fcc-portfolio/master/src/Components/Projects/Images/Twitch.jpg',
@@ -417,8 +362,6 @@ const Projects = props => {
 
     React.createElement("small", null, "Built using VueJS, Axios and Scss."), /*#__PURE__*/
     React.createElement("p", null, "Simple Twitch clone using the new Twitch Helix API and made for the legacy front-end projects on FreeCodeCamp.")), /*#__PURE__*/
-
-
 
 
     React.createElement(Project, {
@@ -440,7 +383,6 @@ const Projects = props => {
 
     React.createElement("small", null, "Built using vanilla Javascript and Scss."), /*#__PURE__*/
     React.createElement("p", null, "Tribute page to Aaron Swartz, a static website built with SCSS and plain Javascript.")), /*#__PURE__*/
-
 
 
     React.createElement(Project, {
@@ -474,13 +416,7 @@ const Projects = props => {
     React.createElement("p", null, "A technical documentation page made for a little React library I published on NPM."))))));
 
 
-
-
-
-
-
 };
-
 
 
 /***********************
@@ -507,9 +443,6 @@ const Contact = props => {
     React.createElement("i", { className: "fas fa-circle dot" }), "com"), ":")), /*#__PURE__*/
 
 
-
-
-
     React.createElement(SocialLinks, null)), /*#__PURE__*/
 
     React.createElement("form", { id: "contact-form", action: "#" }, /*#__PURE__*/
@@ -519,10 +452,7 @@ const Contact = props => {
     React.createElement("input", { className: "button", id: "submit", value: "Submit", type: "submit" })))));
 
 
-
-
 };
-
 
 
 /***********************
@@ -538,10 +468,7 @@ const Footer = props => {
     React.createElement(SocialLinks, null))));
 
 
-
 };
-
-
 
 
 /***********************
@@ -580,9 +507,7 @@ const SocialLinks = props => {
     React.createElement("i", { className: "fab fa-codepen" }))));
 
 
-
 };
-
 
 
 /***********************
@@ -656,7 +581,6 @@ class App extends React.Component {constructor(...args) {super(...args);_defineP
       }
     })();
   }}
-
 
 
 ReactDOM.render( /*#__PURE__*/React.createElement(App, null), document.getElementById('app'));
