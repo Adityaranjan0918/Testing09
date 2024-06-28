@@ -12,18 +12,17 @@ GitHub Profile: https://github.com/AshrafMorningstar
 */
 
 
-
 /* Please ❤ this if you like it! */
 
 
-/* ======================================== * 
+/* ======================================== *
 		        BEST VIEWED FULLSCREEN
    https://codepen.io/ashraf_morningstar
  * ======================================== */
 
  @import url('https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i');
  @import url('https://fonts.googleapis.com/css?family=Dancing+Script:400,700');
- 
+
  body{
      font-family: 'Poppins', sans-serif;
      font-weight: 300;
@@ -51,15 +50,15 @@ GitHub Profile: https://github.com/AshrafMorningstar
      color: #c4c3ca;
      background-color: #000;
  }
- 
+
  /* #Cursor
  ================================================== */
- 
+
  .cursor,
  .cursor2,
  .cursor3{
      position: fixed;
-     border-radius: 50%;	
+     border-radius: 50%;
      transform: translateX(-50%) translateY(-50%);
      pointer-events: none;
      left: -100px;
@@ -94,16 +93,16 @@ GitHub Profile: https://github.com/AshrafMorningstar
      background: rgba(255,255,255,1);
      border-color: transparent;
  }
- 
+
  @media screen and (max-width: 1200px){
      .cursor,.cursor2,.cursor3{
          display: none
      }
  }
- 
+
  /* #Primary style
  ================================================== */
- 
+
  .hero-section {
      position: relative;
      width: 100%;
@@ -176,7 +175,7 @@ GitHub Profile: https://github.com/AshrafMorningstar
      opacity: 1;
      bottom: 5px;
  }
- 
+
  body.about-on .hero-section {
      transform: scale(0.75);
      -webkit-transition-delay: 0ms;
@@ -302,7 +301,7 @@ GitHub Profile: https://github.com/AshrafMorningstar
      font-size: 25px;
      font-weight: 400;
  }
- 
+
  .contact-text {
      position: absolute;
      font-size: 17px;
@@ -407,7 +406,7 @@ GitHub Profile: https://github.com/AshrafMorningstar
          letter-spacing: 0;
      }
  }
- 
+
  .travel-section,
  .wildlife-section,
  .nature-section {
@@ -500,7 +499,7 @@ GitHub Profile: https://github.com/AshrafMorningstar
  }
  /* #Link to page
  ================================================== */
- 
+
  .link-to-portfolio {
        position: fixed;
      bottom: 30px;
@@ -524,3 +523,93 @@ GitHub Profile: https://github.com/AshrafMorningstar
      border-radius: 50%;
      box-shadow: 0 0 0 20px rgba(255,255,255,.1);
  }
+
+/* OVERRIDE WITH FUTURISTIC THEME */
+
+/* NEON-GLASS FUTURISTIC THEME INJECTED BY MASTER BOT */
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --neon-cyan: #00f3ff;
+    --neon-purple: #bc13fe;
+    --deep-space: #050510;
+    --text-glow: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+body {
+    background-color: var(--deep-space);
+    color: #e0e0ff;
+    font-family: 'Inter', 'Roboto', sans-serif;
+    background-image:
+        radial-gradient(circle at 15% 50%, rgba(188, 19, 254, 0.1), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(0, 243, 255, 0.1), transparent 25%);
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Glassmorphism Containers */
+.card, .container, section, header, footer, div[class*="box"], div[class*="wrapper"] {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border-radius: 16px;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Hover Effects */
+.card:hover, .container:hover, button:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 40px 0 rgba(0, 243, 255, 0.2);
+    border-color: var(--neon-cyan);
+}
+
+/* Futuristic Buttons */
+button, .btn, a.button {
+    background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0));
+    border: 1px solid var(--neon-cyan);
+    color: var(--neon-cyan);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px var(--neon-cyan);
+}
+
+button:hover, .btn:hover {
+    background: var(--neon-cyan);
+    color: var(--deep-space);
+    box-shadow: 0 0 20px var(--neon-cyan);
+}
+
+/* Text Glow */
+h1, h2, h3, h4, h5, h6 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #fff, #aaa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 15px rgba(255,255,255,0.3);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--deep-space);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--neon-purple);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--neon-cyan);
+}
