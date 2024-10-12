@@ -24,7 +24,7 @@ gsap.registerPlugin(ScrollTrigger);
         scrub: 3,
     });
 
-    // hills animation 
+    // hills animation
     scene1.to("#h1-1", { y: 3 * speed, x: 1 * speed, scale: 0.9, ease: "power1.in" }, 0)
     scene1.to("#h1-2", { y: 2.6 * speed, x: -0.6 * speed, ease: "power1.in" }, 0)
     scene1.to("#h1-3", { y: 1.7 * speed, x: 1.2 * speed }, 0.03)
@@ -37,7 +37,6 @@ gsap.registerPlugin(ScrollTrigger);
 
     //animate text
     scene1.to("#info", { y: 8 * speed }, 0)
-
 
 
     /*   Bird   */
@@ -72,7 +71,6 @@ gsap.registerPlugin(ScrollTrigger);
     clouds.to("#cloud4", { x: -700, y: 25 }, 0)
 
 
-
     /* Sun motion Animation  */
     let sun = gsap.timeline();
     ScrollTrigger.create({
@@ -83,7 +81,7 @@ gsap.registerPlugin(ScrollTrigger);
         scrub: 1,
     });
 
-    //sun motion 
+    //sun motion
     sun.to("#bg_grad", { attr: { cy: "330" } }, 0.00)
 
     //bg change
@@ -93,7 +91,6 @@ gsap.registerPlugin(ScrollTrigger);
     sun.to("#bg_grad stop:nth-child(4)", { attr: { offset: "0.25" } }, 0.00)
     sun.to("#bg_grad stop:nth-child(5)", { attr: { offset: "0.46" } }, 0.00)
     sun.to("#bg_grad stop:nth-child(6)", { attr: { "stop-color": "#FF9171" } }, 0)
-
 
 
     /*   SCENE 2  */
@@ -112,7 +109,6 @@ gsap.registerPlugin(ScrollTrigger);
     scene2.fromTo("#h2-4", { y: 700 }, { y: 0 }, 0.2)
     scene2.fromTo("#h2-5", { y: 800 }, { y: 0 }, 0.3)
     scene2.fromTo("#h2-6", { y: 900 }, { y: 0 }, 0.3)
-
 
 
     /* Bats */
@@ -155,7 +151,6 @@ gsap.registerPlugin(ScrollTrigger);
     sun2.to("#bg_grad stop:nth-child(6)", { attr: { "stop-color": "#45224A" } }, 0)
 
 
-
     /* Transition (from Scene2 to Scene3) */
     gsap.set("#scene3", { y: 580, visibility: "visible" })
     let sceneTransition = gsap.timeline();
@@ -170,7 +165,6 @@ gsap.registerPlugin(ScrollTrigger);
     sceneTransition.to("#h2-1", { y: -680, scale: 1.5, transformOrigin: "50% 50%" }, 0)
     sceneTransition.to("#bg_grad", { attr: { cy: "-80" } }, 0.00)
     sceneTransition.to("#bg2", { y: 0 }, 0)
-
 
 
     /* Scene 3 */
