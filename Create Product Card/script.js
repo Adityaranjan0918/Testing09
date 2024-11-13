@@ -75,7 +75,6 @@ let slideup = anime({
 })
 
 
-
 function show_hideCTA(param){
     document.querySelector(".cta-button").style.display=param;
      document.querySelector(".cta-text").style.display=param;
