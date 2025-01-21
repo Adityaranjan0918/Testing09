@@ -18,8 +18,6 @@ import "@fontsource/ubuntu/700.css";
 import { theme } from "./theme/index.js";
 
 
-
-
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <ChakraProvider theme={theme}>
