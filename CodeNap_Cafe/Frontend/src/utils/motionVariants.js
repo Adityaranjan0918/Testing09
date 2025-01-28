@@ -21,7 +21,6 @@ export const fadeIn = {
 };
 
 
-
 export const fadeUp = {
     hidden: { opacity: 0, y: 30 },
     visible: {
@@ -33,7 +32,7 @@ export const fadeUp = {
 
 export const slideInFromLeft = {
     hidden: {
-        x: -100, 
+        x: -100,
         opacity: 0
     },
     visible:{
@@ -47,7 +46,7 @@ export const slideInFromLeft = {
 
 export const slideInFromRight = {
     hidden: {
-        x:100, 
+        x:100,
         opacity:0
     },
     visible:{
@@ -67,7 +66,7 @@ export const zoomIn = {
       transition: { duration: 0.6, ease: "easeOut" },
     },
   };
-  
+
 
 export const staggerContainer ={
     hidden:{},
@@ -80,9 +79,6 @@ export const staggerContainer ={
 };
 
 
-
-
-  
   export const slideLeft = {
     hidden: { opacity: 0, x: -50 },
     visible: {
@@ -91,7 +87,7 @@ export const staggerContainer ={
       transition: { duration: 0.8, ease: "easeOut" },
     },
   };
-  
+
   export const slideRight = {
     hidden: { opacity: 0, x: 50 },
     visible: {
@@ -100,7 +96,7 @@ export const staggerContainer ={
       transition: { duration: 0.8, ease: "easeOut" },
     },
   };
-  
+
 
 // These are personal recreations of existing projects, developed by Ashraf Morningstar for learning and skill development. Original project concepts remain the intellectual property of their respective creators.
 https://github.com/AshrafMorningstar
