@@ -13,18 +13,17 @@
 //~ && || !
 
 
-
 //  let temperature = 55
 //  if(temperature < 50){
 //     console.log("Temperature less than 50deg");
 //  }else{
 //      console.log("Temperature is greater than 50deg");
 //  }
- 
+
 
 // let score = 200
 //  this is block scope
-// if(score > 100){                     
+// if(score > 100){
 //     let power = "Fly"
 //     console.log(`User Power: ${power}`);
 // }
