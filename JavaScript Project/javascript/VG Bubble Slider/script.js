@@ -33,11 +33,11 @@ var xmlns = "http://www.w3.org/2000/svg",
   currentIconId,
   oldIconId = -1,
   currentSpeechBubble,
-  dragger, 
+  dragger,
   uiColor = '#FF5EAE',
   textColor = '#FF5EAE',
   iconColor = '#FFF',
-  bubbleFillColor = '#FFF'   
+  bubbleFillColor = '#FFF'
 
 TweenMax.set('svg', {
   visibility: 'visible'
@@ -112,9 +112,9 @@ function makeMenu() {
       }, '-=1')
       .to(c, 1, {
         attr: {
-          r: dotSize 
+          r: dotSize
         },
-        ease: Linear.easeNone      
+        ease: Linear.easeNone
       })
       .to(ic, 1, {
         alpha: 0,
@@ -128,7 +128,6 @@ function makeMenu() {
 
   minDragX = (-(numItems - 1) * spacer);
 
-  
 
   dragger = Draggable.create(dotContainer, {
     type: 'x',
@@ -146,9 +145,9 @@ function makeMenu() {
     overshootTolerance:0,
     dragClickables:true
   })
-  
+
   dragger[0].disable();
-  
+
 
   TweenMax.set(dotGroup, {
     x: 400
@@ -187,7 +186,7 @@ function dragSlider() {
     })
   TweenMax.set(iconContainer, {
     x: posX
-  })  
+  })
   TweenMax.to( bubbleContainer,1, {
     x: posX,
     ease:Elastic.easeOut.config(1, 0.5)
@@ -195,8 +194,8 @@ function dragSlider() {
 }
 
 function throwComplete() {
-  
-  
+
+
   var landed = Math.ceil(dotContainer._gsTransform.x / spacer);
   currentIconId = Math.abs(landed);
 
@@ -207,15 +206,15 @@ function throwComplete() {
 
 function createSpeechBubble(){
  currentSpeechBubble = select('.speechBubbleGroup').cloneNode(true);
-  bubbleContainer.appendChild(currentSpeechBubble); 
+  bubbleContainer.appendChild(currentSpeechBubble);
   TweenMax.set(currentSpeechBubble, {
     y:80,
     scale:0,
      transformOrigin:'50% 100%'
-  })  
+  })
 }
-function showSpeechBubble(){  
-  
+function showSpeechBubble(){
+
   currentSpeechBubble.querySelector('text').textContent = iconArray[currentIconId].toUpperCase();
   var tl = new TimelineMax();
   tl.set(currentSpeechBubble, {
@@ -232,18 +231,18 @@ function showSpeechBubble(){
     //alpha:1,
     scaleY:1
   },'-=1')
-  
+
 }
 
 function clearSpeechBubble(){
 
   var pl = select('.popLines').cloneNode(true);
-  
+
   bubbleContainer.appendChild(pl);
   var tl = new TimelineMax({onComplete:function(){
     if(this.data.lines){
       bubbleContainer.removeChild(this.data.lines);
-    }      
+    }
     }});
   tl.data = {lines:pl};
   tl.set(pl, {
@@ -253,25 +252,24 @@ function clearSpeechBubble(){
     scale:0.8
   })
     .to(pl.querySelectorAll('line'), 0.3, {
-    drawSVG:'100% 100%',    
+    drawSVG:'100% 100%',
     ease:Linear.easeNone
   })
     .to(pl, 0.3, {
       scale:1.4,
       ease:Expo.easeOut
-    
+
   },'-=0.3')
-  
+
     TweenMax.set(currentSpeechBubble, {
       scale:0
     })
-  
 
-  
+
 }
 
 function dragStart(){
-  
+
   clearSpeechBubble()
 }
 
@@ -283,9 +281,9 @@ document.body.onclick = function(e){
   //console.log(e.target.getAttribute('btnId'));
   oldIconId = currentIconId;
   currentIconId = parseInt(e.target.getAttribute('btnId'));
-  
+
   if(oldIconId == currentIconId){
-    
+
     return
   }
     clearSpeechBubble();
@@ -295,8 +293,8 @@ document.body.onclick = function(e){
       onComplete: throwComplete,
       ease:Power1.easeOut
   })
-    
-    
+
+
 }
 
 makeMenu();
