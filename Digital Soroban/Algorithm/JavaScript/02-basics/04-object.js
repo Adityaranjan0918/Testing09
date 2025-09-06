@@ -7,7 +7,6 @@
 */
 
 
-
 // const tinderUser = new Object()    // this is Singleton object
 
 const tinderUser = {}                // this is not singleton object
@@ -30,9 +29,8 @@ const regularUser = {
 }
 
 // console.log(regularUser.fullName.userFullName);
-// console.log(regularUser.fullName?.userFullName)     // About this we will discuss in future 
+// console.log(regularUser.fullName?.userFullName)     // About this we will discuss in future
 // console.log(regularUser.fullName.userFullName.firstName);    // To excess specific detail
-
 
 
 const obj1 = { A: "1", B: "2"}
@@ -41,7 +39,7 @@ const obj3 = { P: "2", N: "5"}
 
 // console.log(obj1, obj2, obj3);       // normal way to excess the value
 // const obj4 = Object.assign( {}, obj1, obj2, obj3)    // assign Operater to Excess the value
-const obj4 = {...obj1, ...obj2, ...obj3}                // Spread Operater to Excess the value 
+const obj4 = {...obj1, ...obj2, ...obj3}                // Spread Operater to Excess the value
 // console.log(obj4);
 
 
@@ -82,7 +80,7 @@ const course = {
 const {Course_Duration} = course    // This method used to print multiple time same obj print
 // console.log(Course_Duration);
 
-// In case mujhe ye name bhut badha lag rhaa hai toh mujhe husko chodta karna hai huske liye second method use hoga which is 
+// In case mujhe ye name bhut badha lag rhaa hai toh mujhe husko chodta karna hai huske liye second method use hoga which is
 
 const {Course_Duration: Duration} = course   // Is method ko use karke ham apne log name ko short use kar sakte hai...
 // console.log(Duration);
