@@ -28,24 +28,6 @@ function App() {
     </div>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
       {/* <div>
         <motion.div
         // square Animation
@@ -53,7 +35,7 @@ function App() {
         //   x:[0,800,800,0,0],
         //   y:[0,0,300,300,0],
         //   rotate:[0,360,-360,0]
-        // }} 
+        // }}
 
         // transition={{
         //   duration: 5,
