@@ -93,7 +93,6 @@ const Sidebar = () => {
     React.createElement("span", { className: "sidebar-themeInputText" }, "Dark")))), /*#__PURE__*/
 
 
-
     React.createElement("ul", { className: "sidebar-list" }, /*#__PURE__*/
     React.createElement("li", { className: "sidebar-listItem active" }, /*#__PURE__*/
     React.createElement("a", null, /*#__PURE__*/
@@ -186,7 +185,6 @@ const Sidebar = () => {
     React.createElement("span", { className: "sidebar-listItemText" }, "Settings")))), /*#__PURE__*/
 
 
-
     React.createElement("div", { className: "sidebar-profileSection" }, /*#__PURE__*/
     React.createElement("img", {
       src: "https://assets.codepen.io/3306515/i-know.jpg",
@@ -195,8 +193,6 @@ const Sidebar = () => {
       alt: "Monica Geller" }), /*#__PURE__*/
 
     React.createElement("span", null, "Monica Geller")))));
-
-
 
 
 };
