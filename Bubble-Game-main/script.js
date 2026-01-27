@@ -24,8 +24,7 @@ for(let i=1; i<=78; i++){
 }
 
 
-
-//  this  function create for timer 
+//  this  function create for timer
 function runTimer() {
   let timerInt = setInterval(function () {
     if (timer > 0) {
